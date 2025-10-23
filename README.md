@@ -22,23 +22,26 @@ First, install the dependencies:
 ```bash
 pnpm install
 ```
+
+> **💡 Pro Tip**: This project uses **direct source imports** - no build step needed for development! Changes to contracts are immediately available. See [NO_BUILD_DEVELOPMENT.md](./NO_BUILD_DEVELOPMENT.md) for details.
+
 ## Database Setup
 
 This project uses SQLite with Drizzle ORM.
 
 1. Start the local SQLite database:
+
 ```bash
 cd apps/server && pnpm db:local
 ```
 
-
 2. Update your `.env` file in the `apps/server` directory with the appropriate connection details if needed.
 
 3. Apply the schema to your database:
+
 ```bash
 pnpm db:push
 ```
-
 
 Then, run the development server:
 
@@ -49,11 +52,16 @@ pnpm dev
 Open [http://localhost:3001](http://localhost:3001) in your browser to see the web application.
 The API is running at [http://localhost:3000](http://localhost:3000).
 
+### API Documentation
 
+The project uses **ORPC's native OpenAPI integration** for automatic API documentation:
 
+- **OpenAPI Documentation**: [http://localhost:3000/docs](http://localhost:3000/docs)
+- **RPC Endpoint**: [http://localhost:3000/rpc](http://localhost:3000/rpc)
 
+Documentation is automatically generated from your ORPC routers and Zod schemas!
 
-
+See [SWAGGER.md](./SWAGGER.md) for detailed documentation guide.
 
 ## Project Structure
 

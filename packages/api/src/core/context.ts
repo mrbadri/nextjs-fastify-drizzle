@@ -1,10 +1,14 @@
 import type { IncomingHttpHeaders } from "node:http";
 
 export async function createContext(req: IncomingHttpHeaders) {
-	// No auth configured
-	return {
-		session: null,
-	};
+  // Extract authorization if needed
+  // const authHeader = req.authorization;
+
+  // No auth configured yet
+  return {
+    session: null,
+    headers: req,
+  };
 }
 
 export type Context = Awaited<ReturnType<typeof createContext>>;

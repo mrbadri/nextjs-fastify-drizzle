@@ -1,6 +1,4 @@
-import { ORPCError, os } from "@orpc/server";
-import type { Context } from "./context";
-
-export const o = os.$context<Context>();
-
-export const publicProcedure = o;
+// Re-export everything
+export * from "./core";
+export * from "./core/procedures";
+export * from "./app.router";

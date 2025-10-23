@@ -26,7 +26,8 @@
     "@orpc/client": "catalog:",
     "@orpc/server": "catalog:",
     "@tanstack/react-query": "^5.85.5",
-    "@my-better-t-app/api": "workspace:*"
+    "@my-better-t-app/api": "workspace:*",
+    "@my-better-t-app/contracts": "workspace:*"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.10",
